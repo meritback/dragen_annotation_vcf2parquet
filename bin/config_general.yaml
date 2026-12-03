@@ -62,7 +62,7 @@ annotation_columns: #cols_to_keep, except for consequence cols:
 annotation_specs:
   maf_cohort: [0]
   maf_gnomad: [0]
-  AC: [0]
+  ac: [0]
   max_af: [0]
   max_af_pops: [0]
   cadd_phred: [0]
